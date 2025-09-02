@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aquaculture & Fisheries Technologist Portfolio</title>
+  <style>
+    /* General Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f4f8fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      background: linear-gradient(to right, #0077b6, #0096c7);
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #caf0f8;
+    }
+
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: #0077b6;
+    }
+
+    /* About Section */
+    #about p {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    /* Skills */
+    #skills ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      list-style: none;
+    }
+
+    #skills li {
+      background: #0077b6;
+      color: white;
+      padding: 10px 20px;
+      margin: 10px;
+      border-radius: 25px;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+
+    #skills li:hover {
+      background: #0096c7;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+    }
+
+    .project h3 {
+      margin-bottom: 10px;
+      color: #0077b6;
+    }
+
+    /* Contact */
+    #contact form {
+      display: flex;
+      flex-direction: column;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    #contact input, #contact textarea {
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    #contact button {
+      padding: 12px;
+      border: none;
+      background: #0077b6;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+
+    #contact button:hover {
+      background: #0096c7;
+    }
+
+    footer {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kurgat Ian Kiplimo</h1>
+    <p>Aquaculture & Fisheries Technologist</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am passionate about advancing sustainable aquaculture and fisheries through
+      innovative research, technology, and best practices. My work focuses on
+      improving fish breeding, hatchery management, and environmental monitoring
+      to support food security and blue economy growth.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills & Expertise</h2>
+    <ul>
+      <li>Fish Hatchery Management</li>
+      <li>Water Quality Monitoring</li>
+      <li>Fisheries Research</li>
+      <li>Aquaculture Technology</li>
+      <li>Data Analysis</li>
+      <li>Sustainable Aquaculture Practices</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects & Work</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <h3>Catfish Fingerling Production</h3>
+        <p>
+          Successfully implemented innovative hatchery practices to improve survival rates of catfish fingerlings.
+        </p>
+      </div>
+      <div class="project">
+        <h3>Water Quality Tracker</h3>
+        <p>
+          Built a digital tool for monitoring and analyzing water temperature and quality for aquaculture systems.
+        </p>
+      </div>
+      <div class="project">
+        <h3>Community Training</h3>
+        <p>
+          Conducted workshops for farmers on sustainable aquaculture and fisheries practices in Kenya.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Kurgat Ian Kiplimo | Aquaculture & Fisheries Technologist</p>
+  </footer>
+</body>
+</html>
